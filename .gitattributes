@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Generated Plotly export: keep it out of the language stats
+*.html linguist-generated
